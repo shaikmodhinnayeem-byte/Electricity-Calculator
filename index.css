@@ -1,0 +1,81 @@
+html,body{
+    margin: 0;
+    height: 100%;
+    font-family: 'Times New Roman', Times, serif;
+    font-size:10pt; 
+    background: rgb(181, 180, 180);
+    color: black;
+    background:url(images/image.png) ;
+}
+.focus{
+    outline: none;
+}
+section{
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+section .panel{
+    width: 400px;
+    height: 450px;
+    padding: 20px;
+    background: linear-gradient(darkorange , orange , black);
+    box-shadow: 0 10px 20px #ccc;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+}
+section .panel h2{
+    text-align: center;
+}
+section .panel h3{
+    border-bottom: 1px solid #ccc;
+}
+section .panel table{
+    border-collapse: collapse;
+}
+section .panel table thead{
+    background: black;
+    color: white;
+}
+section .panel table thead{
+    height: 30px;
+}
+section .panel table tr{
+    height: 30px;
+}
+section .panel table tr th,
+section .panel table tr td{
+    text-align: center;
+    border: 1px solid #ccc;
+}
+section .panel legend{
+    margin-top: 20px;
+    margin-bottom: 5px;
+}
+section .panel input{
+    height: 30px;
+    border: 1px solid grey;
+    border-radius: 4px;
+}
+section .panel button{
+    height: 30px;
+    margin-top: 20px;
+    border: none;
+    background: black;
+    color: white;
+    border-radius: 4px;
+}
+section .panel button:hover{
+    background: darkorange;
+    cursor: pointer;
+}
+section .panel label{
+    margin-top: 30px;
+    font-size: 15pt;
+    font-weight: bold;
+    color: darkgoldenrod;
+    text-align: center;
+}
+

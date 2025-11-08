@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electricity Bill Calculator</title>
+    <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+    <section>
+        <div class="panel">
+            <h2>Electricity bill calculator</h2>
+            <h3>Current Tariff slabs</h3>
+            <table>
+                <thead>
+                <tr>
+                    <th>Units</th>
+                    <th>Rate For Units(₹.)</th>
+                </tr>
+                </thead>
+                <tr>
+                    <td>0 - 100</td>
+                    <td>5.00</td>
+                </tr>
+                <tr>
+                    <td>101 - 200</td>
+                    <td>7.00</td>
+                </tr>
+                <tr>
+                    <td>201 amd above</td>
+                    <td>10.00</td>
+                </tr>
+            </table>
+            <legend>Enter your usage (in units):</legend>
+            <input type="number" id="Units0" />
+            <button onclick="calculateBill">Calculate</button>
+            <label>Total Electricity Bill (₹.):<span id="amount"></span></label>
+        </div>
+    </section>
+</body>
+<script>
+    function calculateBill(){
+        let unitsConsumed = parseFloat(units.value);
+        let billAmount = 0.0;
+
+        //Calculate tariff
+        if(unitsConsumed <=100)
+            billAmount = unitsConsumed * 5.00;
+        else if(unitsConsumed <=200)
+            billAmount = (100 * 5.00) + ((unitsConsumed - 100) * 7.00);
+        else
+            billAmount = (100 * 5.00) + (100 * 7.00) + ((unitsConsumed - 200) * 10.00);
+        amount.innerHTML = billAmount.toFixed(2);
+       }   
+</script>
+</html>
